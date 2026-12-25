@@ -1,0 +1,130 @@
+{
+  "repo": {
+    "timestamp": 1798228825000,
+    "version": 20002,
+    "name": "Skerry",
+    "icon": "source-icon.png",
+    "address": "https://skerryapp.github.io/fdroid/repo",
+    "description": "App downloads and updates."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "Skerry",
+      "categories": [
+        "Digital Wellbeing",
+        "Habit Tracker"
+      ],
+      "suggestedVersionCode": "27",
+      "description": "A skerry is a small island, set apart by the sea, where seals rest and seabirds nest. Skerry gives you the same thing: a little distance from the noise.\n\nYou need an NFC tag to use Skerry. It's a real object, not something on your phone: a small sticker, card or key fob with a chip inside. It doesn't come with the app, but you can buy one online for little money, and most kinds work. No tag? Print a QR code and scan that instead.\n\nGet your life back: choose the few apps to allow, then tap your tag, hold the round icon or scan your QR code to lock everything else. Tap the tag again to unlock for a while.\n\n\u2022 Separate modes, each with its own apps and its own times, such as Work, Sleep and Weekend, Outside for a walk or a hike, or Hideaway, which allows no apps\n\u2022 Driving is built in: it locks by itself with your car or Android Auto, and allows maps and audio\n\u2022 Lock at set times, by hand, or while your headphones or a speaker are connected\n\u2022 Plan an outing ahead, such as Saturday from 10:00 to 12:00: Outside then locks by itself, just that once. Going with someone? Send them an invite, and both phones lock at the same time, once they accept it. The link holds only the day and time\n\u2022 Pause a mode for up to a week, such as for a vacation\n\u2022 Hideaway and Weekend lock by surprise: you never know when\n\u2022 Unlocks last 15 minutes, then lock again by themselves, unless you choose 30 minutes or end the lock early\n\u2022 Island home screen: during a lock, going home shows just the time, what your phone is locked with, and the apps you allow\n\u2022 Always On apps, such as a smoke alarm, that are never blocked\n\u2022 Quick Settings button to lock with one tap\n\u2022 Not locking when you expect it to? Skerry says why, such as a mode you paused or ended early\n\u2022 Light and dark colors\n\u2022 See your time locked next to your screen time\n\u2022 Nothing locks until you add a tag, so you can look around first\n\u2022 Once you're locked, you're locked: until it ends, Skerry can't be uninstalled and the phone's Settings stay closed\n\u2022 Lost your tag? Use an emergency unlock, or, as a last resort for extreme emergencies, a 12-hour wait once those run out\n\u2022 Labs, for optional extras that are off until you turn them on: a quiet pause, while your phone is unlocked, before the apps you choose, and the whole phone in black and white during a lock (Android 15 and later, not on Samsung phones and maybe not on others)\n\nWHY SKERRY NEEDS EACH PERMISSION\nIt can't use the internet, so nothing it sees can leave this phone.\n\nNeeded for locking\n\u2022 Accessibility: Notices when you open a blocked app and covers it, closes floating videos and split screens, keeps Settings closed during a lock and shows the Island home screen. If you turn on \"Pause while unlocked\" in Labs, it also notices when you open one of the apps you chose for that. It checks which apps are on the screen, not what is in them.\n\u2022 Device admin: Stops Skerry from being uninstalled during a lock. It has no other powers over your phone.\n\u2022 NFC: Reads the tag that locks and unlocks your phone. Tags are never changed.\n\nOnly if you use the feature\n\u2022 Nearby devices (Bluetooth): Shows your paired devices, so you can pick your car or headphones, and notices when they connect. It doesn't search for other devices.\n\u2022 Notification access: Hides notifications from blocked apps during a lock, counts them, and brings them back afterwards. Skerry doesn't keep what they say.\n\u2022 Usage access: Compares your screen time with your locked time on the Activity tab, saves which apps you use, how long and at what hour, and lets the backup blocker see which app is open. All of it stays on this phone.\n\u2022 Display over other apps: Lets the backup blocker cover a blocked app.\n\u2022 Camera: Reads the QR code you printed, if you use one instead of a tag. It's only on while you scan, and no picture is kept.\n\u2022 Do Not Disturb access: Turns the screen black and white during a lock, if you switch that on. It isn't offered on Samsung phones, because they stay in color. Android ties this to Do Not Disturb, but Skerry never silences anything.\n\u2022 Notifications: Warns you if app blocking stops. Skerry sends no other notifications.\n\nGiven by Android without asking\n\u2022 Run at startup: Checks that blocking still works after your phone restarts.\n\u2022 Foreground service: Keeps the backup blocker running during a lock, if the main one stops.\n\u2022 Vibration: Buzzes when your tag is read and when you lock.\n\u2022 Advanced Protection status: Warns you if this Android security setting is on, because it can stop Skerry from blocking. Android 16 and later.\n\u2022 Quick Settings button: Lets Android show the Skerry button in the panel you swipe down.\n\u2022 Internal: Added by Android's own building blocks. It keeps other apps from sending messages to Skerry, and gives access to nothing.\n\nSkerry can also see which apps are installed, so you can choose which ones to allow.",
+      "license": "GPL-3.0-only",
+      "name": "Skerry - Physical App Blocker",
+      "sourceCode": "https://github.com/skerryapp/skerry",
+      "summary": "Lock your phone. Find your island.",
+      "added": 1798228823000,
+      "packageName": "io.github.skerryapp.skerry",
+      "lastUpdated": 1798228823000,
+      "localized": {
+        "en-US": {
+          "featureGraphic": "featureGraphic_jJfkT6eyZbu9NdK1ac7XPCbn156nRCUtypqqJFhZrpc=.png",
+          "icon": "icon_ZtfkUGYqYb-QBIeV3WyTIURaZEKHI5dQ6j8ceL_NoW0=.png",
+          "phoneScreenshots": [
+            "1-ebcde726bd32.png",
+            "2-f6e2cb370dc2.png",
+            "3-c26f0121a8c1.png",
+            "4-33be6e9c805c.png",
+            "5-6328b53aadef.png",
+            "6-679a051171b9.png",
+            "7-7a89e8907d3b.png",
+            "8-8196bfae8959.png"
+          ],
+          "whatsNew": "This Skerry has a new app ID, so it installs as a new app. Coming from 0.23 or older: make a setup file (More Settings, Move to a new phone), uninstall the old Skerry, then load the file here.\n\n\u2022 The Lock tab and your modes say why a mode isn't locking\n\u2022 Tag, icon and QR code are together as the three ways to lock\n\u2022 The island has one line for a mode's apps and one for Always On\n\u2022 Skerry's code is public\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "io.github.skerryapp.skerry": [
+      {
+        "added": 1798228823000,
+        "apkName": "io.github.skerryapp.skerry_27.apk",
+        "features": [
+          "android.hardware.nfc"
+        ],
+        "hash": "9d2769fa6c4dee28ae8cfa72188b2c2975538ad3949302949a58b11119a44823",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3069124,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 27,
+        "versionName": "0.24"
+      }
+    ]
+  }
+}

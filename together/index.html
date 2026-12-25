@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Phones away together? An invite in Skerry</title>
+<style>
+  body { margin: 0; background: #faf3fa; color: #3a2545; font: 18px/1.5 system-ui, sans-serif; }
+  main { max-width: 32rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 1rem; }
+  #when { font-size: 1.35rem; font-weight: 600; background: #eedff0; border-radius: 18px; padding: 1rem 1.25rem; margin: 0 0 1.25rem; }
+  a { color: #8a3f9e; }
+  .button { display: block; text-align: center; text-decoration: none; font-weight: 600; border-radius: 12px; padding: .8rem 1rem; margin: 0 0 .75rem; border: 2px solid #8a3f9e; }
+  .main { background: #8a3f9e; color: #fff; }
+  .small { font-size: .95rem; opacity: .85; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Phones away, together?</h1>
+  <p id="when" hidden></p>
+  <p id="what">Someone invited you to put your phones away at the same time.</p>
+  <div id="android">
+    <a class="button main" id="open" hidden>Open in Skerry</a>
+    <a class="button" href="https://skerryapp.github.io/fdroid/">Get Skerry</a>
+    <p class="small" id="after">No Skerry yet? It's a free app for Android that locks away the apps you choose. Get it, add a mode, and then tap the link in your message again. Nothing is planned until you save it there.</p>
+  </div>
+  <p id="apple" hidden>Skerry is only for Android. You can still join in: put your phone away at that time.</p>
+  <p class="small">This page only reads the time from the link you tapped. It isn't sent anywhere.</p>
+</main>
+<script>
+  // The same rules as Invite.kt in the app: version, start in minutes since 1970 in base 36, length in minutes.
+  var show = function () {
+    var get = function (id) { return document.getElementById(id); };
+    var code = location.hash.slice(1), parts = /^1\.([0-9a-z]{1,8})\.([1-9][0-9]{0,3})$/.exec(code);
+    var start = parts ? parseInt(parts[1], 36) * 60000 : 0, minutes = parts ? +parts[2] : 0, end = start + minutes * 60000;
+    var fits = parts && minutes >= 5 && minutes < 1440 && start <= Date.now() + 366 * 86400000, over = fits && end <= Date.now();
+    var apple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+    get("open").hidden = !fits || over || apple;
+    get("when").hidden = !fits;
+    get("android").hidden = apple;
+    get("apple").hidden = !apple || !fits || over;
+    if (!fits) {
+      get("title").textContent = "This invite isn't complete";
+      get("what").textContent = "Part of the link is missing. Ask for a new one, or tap it in the message instead of copying it.";
+      return;
+    }
+    var day = function (t) { return new Date(t).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }); };
+    var time = function (t) { return new Date(t).toLocaleTimeString(navigator.language, { hour: "numeric", minute: "2-digit" }); };
+    get("when").innerText = day(start) + "\n" + time(start) + " to " + time(end);
+    get("title").textContent = over ? "This invite is over" : "Phones away, together?";
+    get("what").textContent = over ? "Its time has passed. Ask for a new one, or invite them yourself." : "Someone invited you to put your phones away at the same time.";
+    get("open").href = "intent://together/" + code + "#Intent;scheme=skerry;package=io.github.skerryapp.skerry;S.browser_fallback_url=" + encodeURIComponent("https://skerryapp.github.io/fdroid/") + ";end";
+  };
+  addEventListener("hashchange", show);
+  show();
+</script>
+</body>
+</html>
