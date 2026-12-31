@@ -1,0 +1,800 @@
+{
+  "repo": {
+    "timestamp": 1798733924000,
+    "version": 20002,
+    "name": "Skerry",
+    "icon": "source-icon.png",
+    "address": "https://skerryapp.com/repo",
+    "description": "App downloads and updates."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "Skerry",
+      "categories": [
+        "Digital Wellbeing",
+        "Habit Tracker"
+      ],
+      "suggestedVersionCode": "41",
+      "description": "Turn your phone into a simple phone. Your home screen becomes a quiet page with only the apps you chose. The rest are blocked.\n\n1. Choose your apps: what always works, what you need by day, and what you need at night.\n2. Put a code in another room. Print it from the app, or buy a small tag online.\n3. Your phone gets simple by day and goes to sleep at night, by itself.\n4. Want everything back? Walk to your code or tag, and scan or tap it.\n\nPhone, Camera and your alarm clock always work, and you're never locked out for good.\n\nFree, with no paywalls or paid extras. No account. No ads. It can't go online.\n\nBACK AT YOUR TAG OR CODE\nTap or scan. Your phone unlocks for 15 minutes, then locks again by itself. You can also choose 30 minutes, or end the lock.\n\nTAG OR CODE? PICK ONE\nYou can install Skerry first and decide later. Nothing locks until you add one.\n\u2022 A code you print: Skerry makes a square code just for you, called a QR code. No printer? Scan it from a computer screen instead.\n\u2022 A tag you stick on: a small sticker, called an NFC tag, that costs very little. Your phone senses it up close, like when you pay with your phone. Any shop is fine. We don't sell them. Search for \"on-metal NFC tag\" for a fridge, or \"NTAG213 sticker\" for a wall. If your phone has no NFC, print a code.\n\nYOU PICK WHAT STAYS OPEN\n\u2022 Always On: for emergencies, day and night, like a smoke alarm or a security camera. They're tucked away on your home screen.\n\u2022 Daytime: what you want on your home screen during the day, like messages, maps and music.\n\u2022 Sleep: the few apps you need at night, or none at all.\nWhatsApp calls and other alarm apps only work during a lock if you pick those apps too. Apps that find a lost phone always work.\n\nCAN'T GET TO YOUR TAG OR CODE?\nYou have 5 emergency unlocks each month, in Skerry's Help tab. After that, you can still get out with a 12-hour wait. Skerry then won't lock by itself until you turn that back on.\n\nWHY IT WORKS\nMost app blockers can be switched off in seconds, right on your phone. With Skerry, you have to get up and walk. During a lock, your phone's Settings stay closed, except for Wi-Fi, so there's no quick way around it. Get your life back.\n\nIT CAN ALSO\n\u2022 Turn on Do Not Disturb or a dark screen while a mode is on\n\u2022 Lock when your car connects, or with headphones or speakers\n\u2022 Have a mode of your own, like family time or weekend mornings, at set times or as a surprise\n\u2022 Pause for a moment before the apps you open without thinking\n\u2022 Limit how long you use an app each day\n\u2022 Show your time locked next to your screen time\n\nWHY THE NAME?\nA skerry is a small, rocky island, set apart by the sea, where seals rest and seabirds nest. Skerry puts you on your own private island: somewhere quiet, with only what you need.\n\nMade by Patrick, one person, not a company.\n\nTO UNINSTALL\nUnlock your phone, then uninstall Skerry like any other app. If Android refuses, search Settings for \"device admin\", switch Skerry off there and try again.\n\nWHY SKERRY NEEDS EACH PERMISSION\nIt can't use the internet, so nothing leaves this phone unless you send or save it yourself.\n\nNeeded for locking\n\u2022 Accessibility: Notices when you open a blocked app and covers it, closes floating videos and split screens, keeps Settings closed during a lock, except for Wi-Fi, and shows the simple home screen. If you turn on \"Pause while unlocked\" or \"Daily time limits\" under Extras, it also notices when you open one of the apps you chose for that. It checks which apps are on the screen, not what is in them.\n\nOnly if you use the feature\n\u2022 NFC: Reads the tag that locks and unlocks your phone, if you use one. If you say yes, it writes Skerry's name on an empty tag, so that Skerry opens right away. Other tags are never changed.\n\u2022 Device admin: If you turn it on, Skerry can't be uninstalled during a lock. It has no other powers over your phone.\n\u2022 Nearby devices (Bluetooth): Shows your paired devices, so you can pick your car or headphones, and notices when they connect. It doesn't search for other devices.\n\u2022 Notification access: Hides notifications from blocked apps during a lock, counts them, and brings them back afterwards. Skerry doesn't keep what they say.\n\u2022 Usage access: Compares your screen time with your locked time on the Activity tab, saves which apps you use, how long and at what hour, keeps to any daily time limits you set, and lets \"Keep blocking if it stops\" see which app is open. All of it stays on this phone.\n\u2022 Display over other apps: Lets Skerry cover a blocked app if app blocking ever stops.\n\u2022 Camera: Reads the QR code you printed, if you use one instead of a tag. It's only on while you scan, and no picture is kept.\n\u2022 Do Not Disturb access: Turns on Do Not Disturb, a dark screen or black and white while a mode is on, if you switch those on for it. You choose who can still call. Skerry doesn't see who calls you.\n\u2022 Notifications: Warns you if app blocking stops. Skerry sends no other notifications.\n\nGiven by Android without asking\n\u2022 Run at startup: Checks that blocking still works after your phone restarts.\n\u2022 Foreground service: Keeps apps blocked during a lock, if app blocking ever stops.\n\u2022 Vibration: Buzzes when your tag is read and when you lock.\n\u2022 Advanced Protection status: Warns you if this Android security setting is on, because it can stop Skerry from blocking. Android 16 and later.\n\u2022 Swipe-down button: Lets Android show it in the panel you swipe down.\n\u2022 Samsung's Modes and Routines: On Samsung phones, turns the dark screen or black and white on and off with your modes, once you've saved them in Samsung's app. It could also read the names of your other routines, but doesn't keep them. Other phones don't have this.\n\u2022 Internal: Added by Android's own building blocks. It keeps other apps from sending messages to Skerry, and gives access to nothing.\n\nSkerry can also see which apps are installed, so you can choose which ones to allow.",
+      "license": "GPL-3.0-only",
+      "name": "Skerry - The Simple Phone App",
+      "sourceCode": "https://github.com/skerryapp/skerry",
+      "summary": "Turn your phone into a simple phone.",
+      "added": 1798733918000,
+      "packageName": "io.github.skerryapp.skerry",
+      "lastUpdated": 1798733921000,
+      "localized": {
+        "en-US": {
+          "featureGraphic": "featureGraphic_jJfkT6eyZbu9NdK1ac7XPCbn156nRCUtypqqJFhZrpc=.png",
+          "icon": "icon_ZtfkUGYqYb-QBIeV3WyTIURaZEKHI5dQ6j8ceL_NoW0=.png",
+          "phoneScreenshots": [
+            "1-11d4b9398714.png",
+            "2-9896cb53ac9a.png",
+            "3-d818c730013b.png",
+            "4-548570c90999.png",
+            "5-1ef4c39c4fd2.png",
+            "6-9ecfc75f7f42.png",
+            "7-45bfe81dcf8c.png",
+            "8-59aa19657d2a.png"
+          ],
+          "whatsNew": "\u2022 Any mode can turn on Do Not Disturb or a dark screen\n\u2022 The setup asks for your days and hours, and lets you add a second way to unlock\n\u2022 \"Pause for a bit\", right below a mode's times\n\u2022 Lock by hand, and see when it really ends if a mode starts meanwhile\n\u2022 Skerry can write its name on an empty tag, so it opens right away\n\u2022 Tap the time on the home screen to open your clock\n\u2022 Fixes for Wi-Fi passwords during a lock, and for the pause coming back too soon\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "io.github.skerryapp.skerry": [
+      {
+        "added": 1798733921000,
+        "apkName": "io.github.skerryapp.skerry_41.apk",
+        "hash": "86310204f52b9c149b9176247b5d0c5e80d9ff6ba0a814befe4ca293cf342dee",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3335208,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "com.samsung.android.app.routines.permission.READ_ROUTINE_INFO",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 41,
+        "versionName": "0.33"
+      },
+      {
+        "added": 1798733921000,
+        "apkName": "io.github.skerryapp.skerry_39.apk",
+        "hash": "cc74cd37ad5fc217d362383f646ccf53e846b5a66be2dbeb46793d48feaa3087",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3302248,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 39,
+        "versionName": "0.32"
+      },
+      {
+        "added": 1798733920000,
+        "apkName": "io.github.skerryapp.skerry_34.apk",
+        "hash": "43b2827788251764e5ff25216ba2a60ade160f213ac63c40f606589401423c3d",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3177228,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 34,
+        "versionName": "0.31"
+      },
+      {
+        "added": 1798733920000,
+        "apkName": "io.github.skerryapp.skerry_33.apk",
+        "hash": "99fadffd2e266a1246d9cd63ed6b39b7032cb85898406de8c2807c2287f599d4",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3160844,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 33,
+        "versionName": "0.30"
+      },
+      {
+        "added": 1798733920000,
+        "apkName": "io.github.skerryapp.skerry_32.apk",
+        "hash": "73de3286db21c05f887b101f88ef2ecc938326ec81c3d9f78e79b5ebcff25fbc",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3160428,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 32,
+        "versionName": "0.29"
+      },
+      {
+        "added": 1798733919000,
+        "apkName": "io.github.skerryapp.skerry_31.apk",
+        "hash": "b98105d5727d46203bfbb229ab8320f915be18280928b22523ff979671bd1112",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3144040,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 31,
+        "versionName": "0.28"
+      },
+      {
+        "added": 1798733919000,
+        "apkName": "io.github.skerryapp.skerry_30.apk",
+        "hash": "88154569c09ae14ab137ce4edebed5cd2c79cad39136dd51bb5ac678ee87ecf1",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3111268,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 30,
+        "versionName": "0.27"
+      },
+      {
+        "added": 1798733919000,
+        "apkName": "io.github.skerryapp.skerry_29.apk",
+        "hash": "d51e42e43bc33d60525ca55b765a85a2634e108498556d2ae6c79fa27a0fd81d",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3111264,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 29,
+        "versionName": "0.26"
+      },
+      {
+        "added": 1798733918000,
+        "apkName": "io.github.skerryapp.skerry_28.apk",
+        "hash": "e69117760f2ff0f112c5fd3ebc441cc03198d7b283bb5e4171190646f6b64cf6",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3111268,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 28,
+        "versionName": "0.25"
+      },
+      {
+        "added": 1798733918000,
+        "apkName": "io.github.skerryapp.skerry_27.apk",
+        "features": [
+          "android.hardware.nfc"
+        ],
+        "hash": "9d2769fa6c4dee28ae8cfa72188b2c2975538ad3949302949a58b11119a44823",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.skerryapp.skerry",
+        "sig": "a1d33e57bf6f60a62aa409d8945227be",
+        "signer": "aecc6fa33c395f6cc3c958523a614fa236f57401fc9bfaed14b8917c0c858d51",
+        "size": 3069124,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.NFC",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NOTIFICATION_POLICY",
+            null
+          ],
+          [
+            "io.github.skerryapp.skerry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 27,
+        "versionName": "0.24"
+      }
+    ]
+  }
+}
